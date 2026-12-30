@@ -27,7 +27,7 @@ Substitua números genéricos ("mais de 10 mil clientes") por relatos verificáv
 - **Exemplo de foco:** em vez de "Equipes adoram nossa plataforma", prefira "Times financeiros de 4 a 10 pessoas reduziram o fechamento mensal de 5 dias para 1 dia".
 
 ### Redução de atrito na ativação
-Entregue valor tangível antes de exigir esforço: ofereça prévia funcional, simulação, template preenchido ou primeiro ganho antes de pedir cadastro extenso ou cartão.
+Entregue valor tangível antes de exigir esforço: ofereça prévia funcional, simulação, modelo preenchido ou primeiro ganho antes de pedir cadastro extenso ou cartão.
 - **Exemplo de foco:** peça só e-mail no início e deixe configurações avançadas para depois do primeiro resultado.
 
 ### Enquadramento de perda versus ganho
@@ -38,8 +38,7 @@ Traduza o desperdício recorrente do status quo em custo concreto de tempo, retr
 Apresente a promessa central e o mecanismo principal na primeira dobra para não sobrecarregar quem avalia o básico; mova detalhes técnicos, integrações e perguntas frequentes para blocos expansíveis ou seções secundárias.
 
 ### Ancoragem transparente e arquitetura de preço
-Compare o preço do plano com uma referência real que o cliente já conhece (tempo da equipe, consultoria externa ou custo de erro) em vez de apresentá-lo no vácuo, e deixe explícito na tabela o que muda de uma faixa para outra.
-- **Limite ético:** nunca invente preço "de/por" inflado artificialmente para simular desconto inexistente.
+Compare o preço do plano com uma referência real que o cliente já conhece (tempo da equipe, consultoria externa ou custo de erro) em vez de apresentá-lo no vácuo, use apenas preços "de/por" reais e verificáveis e deixe explícito na tabela o que muda de uma faixa para outra.
 
 ### Efeito Zeigarnik e progresso visível no onboarding
 Quebre o onboarding em 3 passos objetivos com caminho curto até a conclusão, comece com o primeiro passo já concluído (ex.: conta criada) e mostre o que falta para liberar o benefício principal.
@@ -50,13 +49,13 @@ Enfrente as 3 objeções mais comuns (preço, tempo de implantação, curva de a
 ## Protocolo de teste A/B de copy
 
 Para validar hipóteses de copy sem ruído estatístico:
-- **Hipótese falsificável:** formule 1 hipótese clara ligada a 1 objeção real (ex.: explicitar prazo de implantação na headline reduz abandono no cadastro).
+- **Hipótese falsificável:** formule 1 hipótese clara ligada a 1 objeção real (ex.: explicitar prazo de implantação no título principal reduz abandono no cadastro).
 - **Variável única:** altere 1 variável por variante para saber com certeza o que moveu o resultado.
 - **Métrica primária única:** escolha 1 indicador principal antes de iniciar (ex.: taxa de conversão de cadastro ou checkout), sem trocar a meta no meio do caminho.
-- **Amostra e janela mínimas:** nunca encerre o experimento antes de atingir a amostra mínima calculada e o ciclo semanal completo.
-- **Ordem de prioridade:** teste proposta de valor, oferta e headline antes de micro-ajustes em cor ou rótulo de botão.
+- **Amostra e janela mínimas:** nunca encerre o experimento antes de atingir a amostra mínima calculada e 7 dias corridos (ciclo semanal completo).
+- **Ordem de prioridade:** teste proposta de valor, oferta e título principal antes de micro-ajustes em cor ou rótulo de botão.
 
-## Estrutura textual de e-mail lifecycle
+## Estrutura textual de e-mail de ciclo de vida
 
 Escreva a cadência estritamente em texto e copy (sem HTML), mantendo assunto concreto, 1 ideia central e 1 CTA por mensagem:
 - **1. Boas-vindas:** confirme o que o usuário acabou de liberar e entregue o caminho mais curto para o primeiro valor.
@@ -64,23 +63,8 @@ Escreva a cadência estritamente em texto e copy (sem HTML), mantendo assunto co
 - **3. Objeção e prova:** enfrente a dúvida mais comum de compra com 1 caso real de cliente semelhante e resultado medido.
 - **4. Reativação:** lembre o ganho prático que ficou pendente e ofereça 1 retorno simples, sem pressão artificial.
 
-## Limites éticos obrigatórios
+## Diretrizes de transparência e ética
 
-Recuse e substitua qualquer padrão manipulativo:
-- Escassez fabricada ("últimas 2 vagas" quando o estoque é ilimitado).
-- Cronômetros falsos que reiniciam ao recarregar a página.
-- Custos ocultos revelados só no último passo do checkout.
-- Dificuldade intencional para cancelar assinatura ou excluir conta.
-- Depoimentos inventados ou métricas sem fonte.
-- *Confirmshaming* (culpar ou constranger quem recusa uma oferta) e caixas de opt-in pré-marcadas.
-- Falta de clareza sobre preço total, condições de renovação e cancelamento sem atrito (diretriz editorial de transparência, sem caráter de parecer jurídico).
-
-## Portão de verificação antes de entregar
-
-Antes de entregar, confirme e corrija se faltar:
-
-1. A primeira dobra declara com clareza o que é a oferta, para quem é e qual problema resolve.
-2. Cada seção decisória destaca apenas 1 chamada principal clara.
-3. Cada bloco de texto responde a uma dúvida ou objeção real do comprador.
-4. Todas as provas apresentadas são específicas, verificáveis ou marcadas como lacuna explícita.
-5. Preço, condições e limites do produto aparecem de forma transparente.
+Substitua qualquer padrão manipulativo por transparência prática (diretriz editorial, sem caráter de parecer jurídico). Além dos princípios 1 e 3 e do checklist binário do `SKILL.md` (urgência/escassez reais e provas verificáveis), garanta:
+- **Preço, limites e saída claros:** informe valor total, condições de renovação, limites do produto e política de saída antes do checkout, oferecendo cancelamento e exclusão de conta simples.
+- **Consentimento respeitoso:** use caixas de consentimento desmarcadas por padrão e linguagem neutra para quem recusa a oferta (evitando *confirmshaming*).
